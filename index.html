@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>倉庫ロボット</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <h1>倉庫ロボット</h1>
+  <div class="hud">
+    <div class="hud-item">残り手数 <strong id="moves">24</strong></div>
+    <div class="hud-item">回収 <strong id="collected">0 / 3</strong></div>
+    <div class="hud-item status" id="status">プレイ中</div>
+  </div>
+  <div id="grid" class="grid" role="grid" aria-label="8x8 ゲーム盤面"></div>
+  <div class="controls">
+    <button id="btn-up" aria-label="上へ">↑</button>
+    <div class="row">
+      <button id="btn-left" aria-label="左へ">←</button>
+      <button id="btn-down" aria-label="下へ">↓</button>
+      <button id="btn-right" aria-label="右へ">→</button>
+    </div>
+  </div>
+  <button id="btn-restart" class="restart">リスタート</button>
+</main>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
